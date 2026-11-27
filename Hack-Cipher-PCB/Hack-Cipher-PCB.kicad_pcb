@@ -630,7 +630,7 @@
 		(at 185.5 137.5 180)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=7.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW4"
+		(property "Reference" "RIGHT"
 			(at 3.5 7.5 0)
 			(layer "F.SilkS")
 			(uuid "b6b66284-64a1-4a4d-aaac-5bc53149586f")
@@ -2068,7 +2068,7 @@
 		(at 202 114.5 180)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=7.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW1"
+		(property "Reference" "DOWN"
 			(at 3.25 -2 0)
 			(layer "F.SilkS")
 			(uuid "fe78dcfc-ab2b-49ce-b55f-df36aa0ad55d")
@@ -9612,10 +9612,10 @@
 		(at 149.25 137.25 180)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=7.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW5"
+		(property "Reference" "OK"
 			(at 3 8 0)
 			(layer "F.SilkS")
-			(uuid "2b381d07-c5fe-4151-a360-169555c95d62")
+			(uuid "8cae586f-7d5d-45e9-a921-eaf2c20f9e1f")
 			(effects
 				(font
 					(size 1 1)
@@ -9626,7 +9626,7 @@
 		(property "Value" "SW_Push"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "c3740142-098d-4feb-95b1-b908a9a1f031")
+			(uuid "8d9e1e73-ae52-46ab-a44e-bdc0c991081c")
 			(effects
 				(font
 					(size 1 1)
@@ -9639,7 +9639,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "272e628c-eb7b-45d0-af60-1cb0257a368e")
+			(uuid "b9289e53-3593-4637-8427-6f8b72351b22")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9652,7 +9652,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "263a403e-97d6-45f9-822a-0b0f27445140")
+			(uuid "0ea63e35-1026-4bb3-afd7-3195cdc86157")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9966,10 +9966,10 @@
 		(at 136 137.5 180)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=7.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW6"
+		(property "Reference" "BACK"
 			(at 3.25 8.5 0)
 			(layer "F.SilkS")
-			(uuid "d3d9238a-ace4-4b7b-8c25-0f626ecbfb25")
+			(uuid "e251a9fc-dc1e-481e-91f2-be06b9da7cb7")
 			(effects
 				(font
 					(size 1 1)
@@ -9980,7 +9980,7 @@
 		(property "Value" "SW_Push"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "0645fb60-44d2-412b-bb9f-b4b827c40c2d")
+			(uuid "54cd2fed-2075-45de-850f-920abed9d7e2")
 			(effects
 				(font
 					(size 1 1)
@@ -9993,7 +9993,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d4d607e-ca91-4757-ae23-bc667859b8d2")
+			(uuid "52d70d1b-c2b6-4911-859c-20ddd5d9574f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10006,7 +10006,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "46f5f27c-783e-454a-b729-83cf97ecc74b")
+			(uuid "da71313f-e2da-4c4a-9f9d-dbf0a4b753f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10658,7 +10658,7 @@
 		(at 201.5 124.5 180)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=7.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW2"
+		(property "Reference" "UP"
 			(at 3.25 -2 0)
 			(layer "F.SilkS")
 			(uuid "f562ead6-a700-4d0f-ac0e-5debe5438c94")
@@ -11203,7 +11203,7 @@
 		(at 176 137.25 180)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=7.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW3"
+		(property "Reference" "LEFT"
 			(at 3.25 7.25 0)
 			(layer "F.SilkS")
 			(uuid "8bdacefb-5d13-44ee-b6e7-d3cdd3bb1a58")
@@ -16481,22 +16481,6 @@
 		(uuid "d163b4e9-e7d0-452a-ace3-df80cac83c95")
 	)
 	(segment
-		(start 112 121)
-		(end 112 104.46)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "BAT+")
-		(uuid "5b521d8f-d48b-43e8-90a9-f931f48eca90")
-	)
-	(segment
-		(start 112 104.46)
-		(end 117 99.46)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "BAT+")
-		(uuid "5d8d00f7-7556-4f39-9261-9d8e483951f4")
-	)
-	(segment
 		(start 184.17 115.87)
 		(end 165 96.7)
 		(width 0.2)
@@ -17127,6 +17111,22 @@
 		(layer "B.Cu")
 		(net "LCD_BL")
 		(uuid "e275cd57-5b3b-49c4-bd4a-6f45c3341392")
+	)
+	(segment
+		(start 112 121)
+		(end 112 104.46)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "BAT+")
+		(uuid "5b521d8f-d48b-43e8-90a9-f931f48eca90")
+	)
+	(segment
+		(start 112 104.46)
+		(end 117 99.46)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "BAT+")
+		(uuid "5d8d00f7-7556-4f39-9261-9d8e483951f4")
 	)
 	(segment
 		(start 160.16 94.16)

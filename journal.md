@@ -63,3 +63,12 @@ Added the mounting holes and not much art on the PCB since its gonna be covered 
 OK so i exported the PCB step file , the gerbers zip and BOM . so the PCB is done 
 ![image](https://cdn.hackclub.com/01a1e4a0-ed28-7806-b444-8e2f2f4d4ba0/paste-1794837113516.png)
 **Total time spent: 1.2hr**
+
+## Nov 22 2026 12:05am<3d case>
+I used to use Fusion but since it doesnt work on my comupter anymore i swiched to onshape so im still figuring out the basics of onshape so this might take a while . so first i imported the 3d step of the pcb into the onshape document ![image](https://cdn.hackclub.com/01a1ff80-54ac-7e1b-9dc9-5af994f83fcd/paste-1795287959958.png)but it had like 600 parts so it started lagging , soo i converted them into a composite part ![image](https://cdn.hackclub.com/01a1ff86-46ac-791b-919c-c481cdedde2b/paste-1795288350548.png)![image](https://cdn.hackclub.com/01a1ff86-9c5c-781f-b188-291e6b15ef61/paste-1795288372021.png)  k its 1:31am and i didnt make any progress :/
+ Total time spent :1.3hrs
+
+ ## 27 Nov 2026
+ I have been trying really hard but onshape is just not for me ig and it says "page not responsive " so i opened fusion changed some settigns and guess what ,its somehow  working now and I LOVE fusion ![image](https://cdn.hackclub.com/01a21e31-7d61-725f-bb64-6b093d5468c8/paste-1795802888092.png)
+ OKay it is done ![image](https://cdn.hackclub.com/01a21e74-3091-773e-8efd-96f214636512/paste-1795807258650.png)![image](https://cdn.hackclub.com/01a21e74-6051-7db6-90e7-544e1bef694f/paste-1795807270388.png)![image](https://cdn.hackclub.com/01a21e74-c6db-7d44-a893-b39966d065b9/paste-1795807298516.png)
+ **Total Time Spent :2.6 hrs**

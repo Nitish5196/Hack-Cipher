@@ -7482,7 +7482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38f3f418-0a88-4652-bcda-195c3b621b8f")
-		(property "Reference" "SW6"
+		(property "Reference" "BACK1"
 			(at 252.73 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7544,7 +7544,7 @@
 		(instances
 			(project "Hack-Cipher-PCB"
 				(path "/3248a017-eeee-4de1-9007-23282c982b00"
-					(reference "SW6")
+					(reference "BACK1")
 					(unit 1)
 				)
 			)
@@ -8286,7 +8286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "542cefd0-07a0-4b79-9d9f-25276ffa5dae")
-		(property "Reference" "SW4"
+		(property "Reference" "RIGHT1"
 			(at 254 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8348,7 +8348,7 @@
 		(instances
 			(project "Hack-Cipher-PCB"
 				(path "/3248a017-eeee-4de1-9007-23282c982b00"
-					(reference "SW4")
+					(reference "RIGHT1")
 					(unit 1)
 				)
 			)
@@ -8366,7 +8366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5df39754-5a33-4dbb-9cda-385cb669fa04")
-		(property "Reference" "SW2"
+		(property "Reference" "UP1"
 			(at 252.73 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8428,7 +8428,7 @@
 		(instances
 			(project "Hack-Cipher-PCB"
 				(path "/3248a017-eeee-4de1-9007-23282c982b00"
-					(reference "SW2")
+					(reference "UP1")
 					(unit 1)
 				)
 			)
@@ -9055,7 +9055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bdd5c62-0681-499d-b62c-80688bf6a8f7")
-		(property "Reference" "SW1"
+		(property "Reference" "DOWN1"
 			(at 252.73 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9117,7 +9117,7 @@
 		(instances
 			(project "Hack-Cipher-PCB"
 				(path "/3248a017-eeee-4de1-9007-23282c982b00"
-					(reference "SW1")
+					(reference "DOWN1")
 					(unit 1)
 				)
 			)
@@ -10330,7 +10330,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d812c955-4c42-45e7-895d-27b73bc240ca")
-		(property "Reference" "SW3"
+		(property "Reference" "LEFT1"
 			(at 252.73 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,7 +10392,7 @@
 		(instances
 			(project "Hack-Cipher-PCB"
 				(path "/3248a017-eeee-4de1-9007-23282c982b00"
-					(reference "SW3")
+					(reference "LEFT1")
 					(unit 1)
 				)
 			)
@@ -10724,7 +10724,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f02910e1-916f-4ec0-b6f9-4a462d52195f")
-		(property "Reference" "SW5"
+		(property "Reference" "OK1"
 			(at 252.73 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10786,7 +10786,7 @@
 		(instances
 			(project "Hack-Cipher-PCB"
 				(path "/3248a017-eeee-4de1-9007-23282c982b00"
-					(reference "SW5")
+					(reference "OK1")
 					(unit 1)
 				)
 			)
